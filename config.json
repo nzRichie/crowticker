@@ -1,0 +1,38 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8080
+  },
+  "fetch": {
+    "interval_minutes": 60,
+    "timeout_seconds": 20,
+    "max_age_hours": 72,
+    "max_articles": 60,
+    "max_per_source": 10
+  },
+  "kev": {
+    "enabled": true,
+    "count": 8
+  },
+  "display": {
+    "title": "CROW TICKER",
+    "subtitle": "SECURITY OPERATIONS LAB",
+    "slide_seconds": 30,
+    "matrix_rain": true,
+    "timezone_label": "LOCAL"
+  },
+  "sources": [
+    { "name": "The Hacker News",   "short": "THN",  "url": "https://feeds.feedburner.com/TheHackersNews" },
+    { "name": "BleepingComputer",  "short": "BLEEP", "url": "https://www.bleepingcomputer.com/feed/" },
+    { "name": "Krebs on Security", "short": "KREBS", "url": "https://krebsonsecurity.com/feed/" },
+    { "name": "SecurityWeek",      "short": "SECWK", "url": "https://www.securityweek.com/feed/" },
+    { "name": "Dark Reading",      "short": "DARKR", "url": "https://www.darkreading.com/rss.xml" },
+    { "name": "The Record",        "short": "RECRD", "url": "https://therecord.media/feed/" },
+    { "name": "SANS ISC",          "short": "SANS", "url": "https://isc.sans.edu/rssfeed_full.xml",
+      "exclude_titles": ["Stormcast"] },
+    { "name": "CISA Advisories",   "short": "CISA", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "max_items": 4, "title_prefix": "ICS Advisory: ", "title_prefix_skip": "^CISA " },
+    { "name": "Schneier on Security", "short": "SCHNR", "url": "https://www.schneier.com/feed/atom/" },
+    { "name": "The Register",      "short": "REG",  "url": "https://www.theregister.com/security/headlines.atom" }
+  ]
+}
