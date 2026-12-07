@@ -31,10 +31,7 @@ WEB_DIR = ROOT / "web"
 DATA_DIR = ROOT / "data"
 NEWS_FILE = DATA_DIR / "news.json"
 
-USER_AGENT = (
-    "Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) "
-    "Chrome/130.0 Safari/537.36 CROW-Ticker-Display/1.0"
-)
+USER_AGENT = "CROW-Ticker-Display/1.0 (RSS reader)"
 
 NS = {
     "atom": "http://www.w3.org/2005/Atom",
